@@ -1,1 +1,1 @@
-Welcome to the AppAuth-Android wiki!@wh11tew0lf
+AppAuth-Android [Documentation](https://tinyurl.com/y88uzuld)
